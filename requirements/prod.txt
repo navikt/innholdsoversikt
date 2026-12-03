@@ -4,22 +4,22 @@
 #
 #    pip-compile --output-file=requirements/prod.txt pyproject.toml
 #
-certifi==2026.10.23
+certifi==2026.11.20
     # via requests
 cffi==2.1.1
     # via cryptography
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 cryptography==50.0.2
     # via
     #   google-auth
     #   innholdsoversikt (pyproject.toml)
-google-api-core[grpc]==2.43.2
+google-api-core[grpc]==2.44.0
     # via
     #   google-cloud-bigquery
     #   google-cloud-core
     #   google-cloud-storage
-google-auth==2.62.0
+google-auth==2.63.1
     # via
     #   google-api-core
     #   google-cloud-bigquery
@@ -31,7 +31,7 @@ google-cloud-core==2.8.0
     # via
     #   google-cloud-bigquery
     #   google-cloud-storage
-google-cloud-storage==3.17.1
+google-cloud-storage==3.17.2
     # via innholdsoversikt (pyproject.toml)
 google-crc32c==1.9.0
     # via
@@ -45,11 +45,11 @@ googleapis-common-protos==1.76.0
     # via
     #   google-api-core
     #   grpcio-status
-grpcio==1.85.1
+grpcio==1.85.4
     # via
     #   google-api-core
     #   grpcio-status
-grpcio-status==1.85.1
+grpcio-status==1.85.4
     # via google-api-core
 idna==3.20
     # via requests
@@ -57,9 +57,9 @@ numpy==2.4.6
     # via
     #   innholdsoversikt (pyproject.toml)
     #   pandas
-packaging==26.3
+packaging==26.4
     # via google-cloud-bigquery
-pandas==3.1.0
+pandas==3.1.1
     # via innholdsoversikt (pyproject.toml)
 proto-plus==1.29.0
     # via google-api-core
