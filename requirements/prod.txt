@@ -31,7 +31,7 @@ google-cloud-core==2.8.0
     # via
     #   google-cloud-bigquery
     #   google-cloud-storage
-google-cloud-storage==3.17.1
+google-cloud-storage==3.17.2
     # via innholdsoversikt (pyproject.toml)
 google-crc32c==1.9.0
     # via
@@ -45,11 +45,11 @@ googleapis-common-protos==1.76.0
     # via
     #   google-api-core
     #   grpcio-status
-grpcio==1.85.3
+grpcio==1.85.4
     # via
     #   google-api-core
     #   grpcio-status
-grpcio-status==1.85.3
+grpcio-status==1.85.4
     # via google-api-core
 idna==3.20
     # via requests
@@ -57,7 +57,7 @@ numpy==2.4.6
     # via
     #   innholdsoversikt (pyproject.toml)
     #   pandas
-packaging==26.3
+packaging==26.4
     # via google-cloud-bigquery
 pandas==3.1.1
     # via innholdsoversikt (pyproject.toml)
