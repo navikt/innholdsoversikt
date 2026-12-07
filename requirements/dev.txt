@@ -124,7 +124,7 @@ pathspec==1.1.1
     #   mypy
 pexpect==4.9.0
     # via ipython
-platformdirs==4.14.8
+platformdirs==4.14.9
     # via
     #   black
     #   jupyter-core
