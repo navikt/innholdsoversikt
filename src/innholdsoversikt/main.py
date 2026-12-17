@@ -164,12 +164,14 @@ def forbered_innholdsoversikt_datasett() -> pd.DataFrame:
         for path, subdirs, files in os.walk(arksti)
         for name in files
     ]
-    alt = publisert + avpublisert
-    df = bygg_dataframe(alt)
+    df = pd.concat(
+        [
+            bygg_dataframe(publisert).assign(status="publisert"),
+            bygg_dataframe(avpublisert).assign(status="avpublisert"),
+        ],
+        ignore_index=True,
+    )
     df_ark = bygg_dataframe(arkivert)
-    df["status"] = [
-        "publisert" if x is not None else "avpublisert" for x in df["publishFrom"]
-    ]
     df_ark["status"] = [
         "arkivert" if x.startswith("/archive") else "mangler status"
         for x in df_ark["_path"]
