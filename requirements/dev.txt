@@ -32,24 +32,24 @@ et-xmlfile==2.0.0
     # via openpyxl
 executing==2.3.0
     # via stack-data
-google-api-core[grpc]==2.45.0
+google-api-core[grpc]==2.46.1
     # via
     #   google-cloud-bigquery
     #   google-cloud-core
     #   google-cloud-storage
-google-auth==2.63.3
+google-auth==2.63.5
     # via
     #   google-api-core
     #   google-cloud-bigquery
     #   google-cloud-core
     #   google-cloud-storage
-google-cloud-bigquery==3.47.1
+google-cloud-bigquery==3.47.2
     # via innholdsoversikt (pyproject.toml)
-google-cloud-core==2.8.0
+google-cloud-core==2.9.1
     # via
     #   google-cloud-bigquery
     #   google-cloud-storage
-google-cloud-storage==3.17.3
+google-cloud-storage==3.18.1
     # via innholdsoversikt (pyproject.toml)
 google-crc32c==1.9.1
     # via
@@ -69,7 +69,7 @@ grpcio==1.86.0
     #   grpcio-status
 grpcio-status==1.86.0
     # via google-api-core
-idna==3.21
+idna==3.22
     # via requests
 ipykernel==7.4.0
     # via innholdsoversikt (pyproject.toml)
@@ -81,7 +81,7 @@ ipython-pygments-lexers==1.2.0
     # via ipython
 isort==9.0.2
     # via innholdsoversikt (pyproject.toml)
-jedi==0.20.1
+jedi==0.20.2
     # via ipython
 jupyter-client==8.10.0
     # via ipykernel
@@ -116,7 +116,7 @@ packaging==26.4
     #   ipykernel
 pandas==3.1.2
     # via innholdsoversikt (pyproject.toml)
-parso==0.8.7
+parso==0.8.8
     # via jedi
 pathspec==1.1.1
     # via
@@ -124,7 +124,7 @@ pathspec==1.1.1
     #   mypy
 pexpect==4.9.0
     # via ipython
-platformdirs==4.14.9
+platformdirs==4.14.10
     # via
     #   black
     #   jupyter-core
@@ -132,7 +132,7 @@ prompt-toolkit==3.0.53
     # via ipython
 proto-plus==1.29.0
     # via google-api-core
-protobuf==7.36.2
+protobuf==7.37.0
     # via
     #   google-api-core
     #   googleapis-common-protos
